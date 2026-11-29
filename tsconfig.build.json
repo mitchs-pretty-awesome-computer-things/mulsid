@@ -6,14 +6,17 @@
 		"allowImportingTsExtensions": true,
 		"rewriteRelativeImportExtensions": true,
 		"verbatimModuleSyntax": true,
-		"stripInternal": true,
-		"isolatedModules": true,
 		"declaration": true,
 		"sourceMap": true,
 		"outDir": "dist",
 		"rootDir": ".",
 		"noEmit": false,
-		"skipLibCheck": true
+		"skipLibCheck": true,
+
+		"strict": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedIndexedAccess": true,
+		"noImplicitOverride": true
 	},
 	"exclude": ["test/**", "dist/**"]
 }
