@@ -7,5 +7,5 @@
  * 18-bit randomness value and a timestamp tick derived from 9 ms increments.
  */
 
-export { monotonicMULSID } from "./src/monotonic.ts";
-export { decodeTimestamp, mulsid } from "./src/mulsid.ts";
+export { monotonicMULSID } from "./monotonic.ts";
+export { decodeTimestamp, mulsid } from "./mulsid.ts";

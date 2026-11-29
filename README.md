@@ -24,11 +24,6 @@ npm install @mpact/mulsid
 bun add @mpact/mulsid
 ```
 
-### Deno
-```sh
-deno add jsr:@mpact/mulsid
-```
-
 ## Usage
 
 To generate a random MULSID, you can import and use the `mulsid` function
