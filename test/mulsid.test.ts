@@ -1,14 +1,14 @@
 import { describe, expect, test } from "bun:test";
-import { monotonicMULSID, monotonicMULSIDFactory } from "../src/monotonic";
-import { decodeTimestamp, mulsid } from "../src/mulsid";
+import { monotonicMULSID, monotonicMULSIDFactory } from "../src/monotonic.ts";
+import { decodeTimestamp, mulsid } from "../src/mulsid.ts";
 import {
 	decodePacked,
 	fromBase62,
 	MAX_TICK,
 	MULSID_LENGTH,
 	TICK_WIDTH,
-} from "../src/util";
-import { MAX_RANDOMNESS_VALUE } from "./util";
+} from "../src/util.ts";
+import { MAX_RANDOMNESS_VALUE } from "./util.ts";
 
 describe("mulsid()", () => {
 	test("has correct length", () => {

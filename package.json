@@ -28,6 +28,7 @@
 	"scripts": {
 		"fmt": "bunx biome check --write",
 		"build": "bunx tsc -p tsconfig.build.json",
+		"typecheck": "tsc --noEmit",
 		"clean": "rm -rf ./dist",
 		"prepublishOnly": "bun run clean && bun run build"
 	},

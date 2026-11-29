@@ -1,18 +1,19 @@
 {
 	"compilerOptions": {
-		"noEmit": false,
-		"outDir": "dist",
-		"declaration": true,
-		"emitDeclarationOnly": false,
-		"sourceMap": true,
-
 		"target": "ES2020",
-		"module": "ES2020",
-		"moduleResolution": "Bundler",
+		"module": "NodeNext",
+		"moduleResolution": "NodeNext",
+		"allowImportingTsExtensions": true,
+		"rewriteRelativeImportExtensions": true,
 		"verbatimModuleSyntax": true,
 		"stripInternal": true,
 		"isolatedModules": true,
+		"declaration": true,
+		"sourceMap": true,
+		"outDir": "dist",
+		"rootDir": ".",
+		"noEmit": false,
 		"skipLibCheck": true
 	},
-	"exclude": ["**/*.test.ts", "dist/**"]
+	"exclude": ["test/**", "dist/**"]
 }

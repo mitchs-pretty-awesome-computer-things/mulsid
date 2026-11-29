@@ -6,7 +6,7 @@ import {
 	RANDOMNESS_BITS,
 	randomBits,
 	toBase62,
-} from "./util";
+} from "./util.ts";
 
 /**
  * Creates a monotonic MULSID factory function.

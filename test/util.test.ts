@@ -10,8 +10,8 @@ import {
 	MULSID_LENGTH,
 	RANDOMNESS_BITS,
 	toBase62,
-} from "../src/util";
-import { MAX_RANDOMNESS_VALUE } from "./util";
+} from "../src/util.ts";
+import { MAX_RANDOMNESS_VALUE } from "./util.ts";
 
 describe("getTimestamp()", () => {
 	test("should return an integer", () => {

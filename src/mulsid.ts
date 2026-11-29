@@ -4,7 +4,7 @@ import {
 	getTimestamp,
 	randomBits,
 	TICK_WIDTH,
-} from "./util";
+} from "./util.ts";
 
 /**
  * Generates a MULSID (Mini Unique Lexicographically-Sortable ID).
