@@ -10,24 +10,24 @@
 	"bugs": {
 		"url": "https://github.com/mitchs-pretty-awesome-computer-things/mulsid/issues"
 	},
-	"keywords": ["mulsid", "id", "lexicographically sortable", "sortable", "monotonic", "unique id", "short id", "lightweight", "esm", "typescript", "bun", "nodejs", "deno", "edge", "browser"],
+	"keywords": ["mulsid", "id", "lexicographically sortable", "sortable", "monotonic", "unique id", "short id", "lightweight", "esm", "typescript", "bun", "nodejs", "edge", "browser"],
 	"author": {
 		"name": "Mitchell Adair",
 		"url": "https://github.com/mitchwadair"
 	},
 	"license": "MIT",
 	"type": "module",
-	"main": "./dist/mod.js",
-	"types": "./dist/mod.d.ts",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
 	"exports": {
 		".": {
-			"types": "./dist/mod.d.ts",
-			"import": "./dist/mod.js"
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
 		}
 	},
 	"scripts": {
 		"fmt": "bunx biome check --write",
-		"build": "bunx tsc -p tsconfig.build.json",
+		"build": "bunx tsup",
 		"typecheck": "bunx tsc -p tsconfig.json --noEmit",
 		"clean": "rm -rf ./dist",
 		"prepublishOnly": "bun run clean && bun run build"
@@ -35,10 +35,9 @@
 	"files": ["dist", "README.md", "LICENSE"],
 	"devDependencies": {
 		"@biomejs/biome": "2.2.5",
-		"@types/bun": "1.3.13"
-	},
-	"peerDependencies": {
-		"typescript": "^5.7"
+		"@types/bun": "1.4.5",
+		"tsup": "9.0.0",
+		"typescript": "5.9.3"
 	},
 	"publishConfig": {
 		"access": "public"
